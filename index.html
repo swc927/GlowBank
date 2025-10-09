@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GlowBank by SWC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div id="loginScreen" class="screen">
+    <div class="card loginCard">
+      <h1 class="brand">GlowBank <span class="by">by SWC</span></h1>
+      <p class="muted">Welcome back</p>
+      <button id="loginBtn" class="glowBtn">Log in</button>
+    </div>
+  </div>
+
+  <div id="appShell" class="hidden">
+    <header class="topbar">
+      <div class="brandSmall">GlowBank <span>by SWC</span></div>
+      <div class="profile">Welcome back!</div>
+    </header>
+
+    <main id="main" class="main">
+      <section class="left">
+        <div class="card balanceCard">
+          <div class="label">Available balance</div>
+          <div id="balance" class="balance">SGD 0</div>
+          <div class="meta">Account number 012 345 678</div>
+          <div class="totals">
+            <div>Incoming <span id="totalIn">SGD 0</span></div>
+            <div>Outgoing <span id="totalOut">SGD 0</span></div>
+          </div>
+        </div>
+
+        <div class="card transferCard">
+          <h3>Transfer funds</h3>
+          <div class="row">
+            <label for="toAccount">To account</label>
+            <input id="toAccount" placeholder="e g 123 456 789">
+          </div>
+          <div class="row">
+            <label for="amount">Amount</label>
+            <input id="amount" type="number" placeholder="1000">
+          </div>
+          <div class="row actions">
+            <button id="transferBtn" class="glowBtn">Send</button>
+            <button id="addFakeIncome" class="ghostBtn" title="Add one random income">Add income</button>
+            <button id="toggleAuto" class="ghostBtn">Pause auto income</button>
+            <button id="triggerSale" class="ghostBtn">Trigger test sale</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="right">
+        <div class="card streamsCard">
+          <h4>Income streams</h4>
+          <div id="streams" class="streams"></div>
+        </div>
+
+        <div class="card txList">
+          <h4>Recent activity</h4>
+          <div id="txList" class="transactions"></div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <div>Simulation mode only. Not real money.</div>
+      <div>Work hard!</div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
