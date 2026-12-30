@@ -11,3 +11,7 @@ Notes
 • Auto income every few seconds with 300 varied streams
 • Rare property and mansion sales appear with realistic sizes and optional fee deductions
 • Simulation only. Not real money.
+
+## Tool update
+
+Keep demo transaction descriptions literal and label every simulated transaction.

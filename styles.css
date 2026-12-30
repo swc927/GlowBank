@@ -53,3 +53,15 @@ html, body { height: 100%; margin: 0; font-family: Inter, system-ui, Arial, sans
 .tx .amt { font-weight: 800; }
 
 .footer { padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; opacity: 0.9; font-size: 13px; }
+
+@media screen and (max-width: 760px) {
+  .main, .streams { grid-template-columns: minmax(0, 1fr); }
+  .topbar, .actions, .buttons, .row, .hero, .hero_actions, .stage-controls, .prompt-actions, .pillset { flex-wrap: wrap; }
+  .panel, .stage, .card, .controls, .field, .hero_actions, .stage-wrap, .slide-body, input, select, textarea, button {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  button { white-space: normal; overflow-wrap: anywhere; }
+  .loginCard { width:100%; }
+}

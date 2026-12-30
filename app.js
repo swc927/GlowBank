@@ -135,7 +135,9 @@ function updateBalanceUI() {
 function addTransaction({ type = "income", title = "Income", amount = 0, note = "" }) {
   const el = document.createElement("div");
   el.className = "tx " + (type === "income" ? "income" : "out");
-  el.innerHTML = `<div class="meta"><div class="title">${title}</div><div class="subtitle">${note}</div></div><div class="amt">${formatMoney(amount)}</div>`;
+  el.innerHTML = `<div class="meta"><div class="title"></div><div class="subtitle"></div></div><div class="amt">${formatMoney(amount)}</div>`;
+  el.querySelector(".title").textContent = title;
+  el.querySelector(".subtitle").textContent = "Simulation · " + note;
   txList.prepend(el);
   while (txList.children.length > 400) txList.removeChild(txList.lastChild);
 }
